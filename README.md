@@ -21,3 +21,5 @@ Issues and PRs welcome.
 Released under the MIT License.
 
 <!-- updated 2026-06-18 -->
+
+<!-- updated 2026-06-19 -->
